@@ -1,0 +1,1 @@
+wanderlei finished. Distinct forms per class (all workers): [43008, 43008, 21504, 21504, 21504, 21504, 21504, 7985, 5376, 5376], total 212273. Forms outside the 10 classes: 0.

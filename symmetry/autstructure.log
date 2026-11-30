@@ -1,0 +1,3 @@
+|Aut| = 86016 ; image in S_16 (signs forgotten): 43008 ; kernel: 2
+orbits on the 16 columns: [16]
+element orders: {1: 1, 2: 1039, 3: 896, 4: 14448, 6: 17024, 7: 3072, 8: 18816, 12: 10752, 14: 9216, 16: 10752}

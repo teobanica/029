@@ -1,0 +1,21 @@
+0.17 h  starts 1236992  converged 995284  distinct 195123
+0.33 h  starts 2433024  converged 1957760  distinct 202584
+0.50 h  starts 3612672  converged 2907595  distinct 203939
+0.67 h  starts 4759552  converged 3830994  distinct 204364
+0.83 h  starts 5894144  converged 4744321  distinct 204643
+1.00 h  starts 7077888  converged 5697481  distinct 204823
+1.17 h  starts 8265728  converged 6654049  distinct 204960
+1.33 h  starts 9445376  converged 7603306  distinct 205070
+1.50 h  starts 10637312  converged 8562637  distinct 205164
+1.67 h  starts 11829248  converged 9522658  distinct 205274
+1.84 h  starts 13025280  converged 10485952  distinct 205368
+2.00 h  starts 14221312  converged 11448656  distinct 205456
+2.17 h  starts 15417344  converged 12411295  distinct 205541
+2.34 h  starts 16617472  converged 13377144  distinct 205654
+2.50 h  starts 17817600  converged 14343495  distinct 205746
+2.67 h  starts 19017728  converged 15308853  distinct 205846
+2.84 h  starts 20185088  converged 16248333  distinct 205955
+3.00 h  starts 21356544  converged 17191758  distinct 206042
+3.17 h  starts 22532096  converged 18138279  distinct 206139
+3.34 h  starts 23715840  converged 19091152  distinct 206252
+END  starts 24784896  converged 19951978  distinct 206339

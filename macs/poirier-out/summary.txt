@@ -1,0 +1,4 @@
+END  starts 24743936  converged 19919704  distinct 206396
+END  starts 24756224  converged 19930168  distinct 206382
+END  starts 24784896  converged 19951978  distinct 206339
+distinct forms over all workers: 209927
