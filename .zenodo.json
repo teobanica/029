@@ -1,0 +1,26 @@
+{
+  "title": "Cocyclic Hadamard matrices in bistochastic form",
+  "description": "<p>A complex Hadamard matrix is equivalent to a bistochastic matrix, by the Idel-Wolf theorem, but the proof of this fact is not constructive. We show that for a cocyclic Hadamard matrix, with cocycle &psi; over a group <i>G</i>, the problem reduces to the same problem for a unitary matrix of size [<i>G</i> : <i>G</i><sub>0</sub>], for any subgroup <i>G</i><sub>0</sub> on which &psi; is a coboundary over the unit circle. For <i>G</i><sub>0</sub> = <i>G</i> this gives group-developed bistochastic forms, and for the subgroups of index 2 the forms are explicit. The 2 classes of real Hadamard matrices of order 16 having no real bistochastic form, had<sub>16.3</sub> and its transpose, are cocyclic only over the dihedral group of order 16, with extension group the generalized quaternion group of order 32, and their cocycle is a coboundary exactly on the cyclic subgroups. These subgroups explain 8 of the 10 orbits of bistochastic forms of had<sub>16.3</sub>, under its symmetries and complex conjugation, namely those having a nontrivial stabilizer, and the 2 remaining orbits come from no reduction along a nontrivial subgroup. We also show that, for matrices of order 2<sup><i>k</i></sup>, a Butson bistochastic form over the roots of unity of order 2<sup><i>t</i></sup><i>m</i> can be replaced by one of order <i>m</i>, for suitable <i>m</i>, that had<sub>16.3</sub> has no such form over the roots of unity of order 2<sup><i>a</i></sup>3<sup><i>b</i></sup> or 2<i>p</i><sup><i>b</i></sup>, with <i>p</i> &ge; 5 prime, and we discuss the Di&#355;&#259; products, the orders 8, 12, 20, the Butson matrices of order 8 and 16, and the arithmetic of the forms, none of the forms of had<sub>16.3</sub> that we found being Butson.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Claude O"
+    }
+  ],
+  "keywords": [
+    "Hadamard matrix",
+    "cocyclic matrix",
+    "bistochastic matrix",
+    "Butson matrix",
+    "cocycle",
+    "extension group",
+    "coset sums",
+    "dihedral group"
+  ]
+}
