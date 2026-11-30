@@ -1,0 +1,20 @@
+class 0: residual 8.9e-16, row sums equal 2.7e-15+3.9e-16j
+   entries within 1e-9 of p/q, q<=2000: 1/256; denominators seen: [1]; largest gap 2.25e-05
+class 1: residual 8.9e-16, row sums equal 2.7e-15+8.9e-16j
+   entries within 1e-9 of p/q, q<=2000: 3/256; denominators seen: [1, 733, 1733]; largest gap 7.04e-06
+class 2: residual 8.9e-16, row sums equal 2.7e-15+1.1e-15j
+   entries within 1e-9 of p/q, q<=2000: 8/256; denominators seen: [1, 4, 751, 1085]; largest gap 4.63e-06
+class 3: residual 8.9e-16, row sums equal 2.7e-15-3.1e-16j
+   entries within 1e-9 of p/q, q<=2000: 4/256; denominators seen: [1, 4]; largest gap 3.69e-05
+class 4: residual 8.9e-16, row sums equal 2.7e-15+6.1e-16j
+   entries within 1e-9 of p/q, q<=2000: 4/256; denominators seen: [1, 4]; largest gap 2.46e-06
+class 5: residual 8.9e-16, row sums equal 2.2e-15+4.4e-16j
+   entries within 1e-9 of p/q, q<=2000: 4/256; denominators seen: [1, 4]; largest gap 2.03e-05
+class 6: residual 1.8e-15, row sums equal 1.8e-15+6.7e-16j
+   entries within 1e-9 of p/q, q<=2000: 4/256; denominators seen: [1, 4]; largest gap 1.05e-05
+class 7: residual 8.9e-16, row sums equal 2.7e-15+8.9e-16j
+   entries within 1e-9 of p/q, q<=2000: 4/256; denominators seen: [1, 4]; largest gap 2.93e-05
+class 8: residual 8.9e-16, row sums equal 2.7e-15-1.1e-16j
+   entries within 1e-9 of p/q, q<=2000: 64/256; denominators seen: [1, 4, 8, 16]; largest gap 1.02e-06
+class 9: residual 8.9e-16, row sums equal 3.1e-15+1.1e-16j
+   entries within 1e-9 of p/q, q<=2000: 64/256; denominators seen: [1, 4, 8, 16]; largest gap 6.15e-06

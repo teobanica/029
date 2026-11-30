@@ -1,0 +1,14 @@
+had16.0 over mu_2: 448 column vectors (b_0=1), 0s
+ row-sum ratio exponents: [0.0, -0.0, -0.0, -0.0, -0.0, -0.0, 1.0, 1.0, -0.0, 1.0, -0.0, 1.0, -0.0, 1.0, 1.0, -0.0]
+ with row phases also in mu_r: 448
+ explicit: col exps [0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 0, 1, 1, 0]  row exps [0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 0, 1, 1, 0]  bistochastic: True True  lambda= (4+0j)
+had16.1 over mu_2: 192 column vectors (b_0=1), 0s
+ row-sum ratio exponents: [0.0, -0.0, -0.0, -0.0, -0.0, -0.0, 1.0, 1.0, -0.0, 1.0, -0.0, 1.0, 1.0, -0.0, -0.0, 1.0]
+ with row phases also in mu_r: 192
+ explicit: col exps [0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 0, 1, 1, 0]  row exps [0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1]  bistochastic: True True  lambda= (4+0j)
+had16.2 over mu_2: 64 column vectors (b_0=1), 0s
+ row-sum ratio exponents: [0.0, -0.0, -0.0, -0.0, -0.0, -0.0, 1.0, 1.0, -0.0, 1.0, -0.0, 1.0, 1.0, -0.0, -0.0, 1.0]
+ with row phases also in mu_r: 64
+ explicit: col exps [0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 0, 1, 1, 0]  row exps [0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1]  bistochastic: True True  lambda= (4+0j)
+had16.3 over mu_2: 0 column vectors (b_0=1), 0s
+had16.4 over mu_2: 0 column vectors (b_0=1), 0s

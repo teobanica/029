@@ -1,0 +1,9 @@
+had20.0: 2051 forms, 21 on families
+   family: coordinates varying along it: 18 of 20 ; constant ones (phases/2pi): [0.0, 0.25]
+   family: coordinates varying along it: 8 of 20 ; constant ones (phases/2pi): [0.0, 0.5, 1.0, 0.5, 0.75, 0.25, 0.75, 0.0, 0.0, 0.75, 0.75, 0.75]
+had20.1: 2107 forms, 32 on families
+   family: coordinates varying along it: 8 of 20 ; constant ones (phases/2pi): [0.0, 0.0, 0.5, 0.25, 0.0, 0.0, 0.75, 0.25, 0.25, 0.25, 0.25, 0.5]
+   family: coordinates varying along it: 19 of 20 ; constant ones (phases/2pi): [0.0]
+had20.2: 2114 forms, 9 on families
+   family: coordinates varying along it: 16 of 20 ; constant ones (phases/2pi): [0.0, 0.75, 0.5, 0.75]
+   family: coordinates varying along it: 12 of 20 ; constant ones (phases/2pi): [0.0, 0.25, 0.352416, 0.75, 0.5, 0.75, 0.5, 0.102416]

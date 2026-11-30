@@ -1,0 +1,39 @@
+Dita row groups: [0, 1, 2, 3, 4, 5, 6, 7] [8, 9, 10, 11, 12, 13, 14, 15]
+
+class 8: column phases frac parts [np.float64(0.0), np.float64(0.899298)], row [np.float64(0.564242), np.float64(0.838689)]
+  column split: [[0, 3, 4, 7, 9, 10, 13, 15], [1, 2, 5, 6, 8, 11, 12, 14]] 
+  row split: [[0, 1, 2, 5, 10, 11, 12, 14], [3, 4, 6, 7, 8, 9, 13, 15]]
+
+class 9: column phases frac parts [np.float64(0.0), np.float64(0.930712)], row [np.float64(0.266383), np.float64(0.61577)]
+  column split: [[0, 3, 5, 6, 9, 10, 12, 14], [1, 2, 4, 7, 8, 11, 13, 15]] 
+  row split: [[0, 3, 5, 7, 10, 12, 13, 14], [1, 2, 4, 6, 8, 9, 11, 15]]
+class 8: w = exp(2 pi i * 0.056206137780277),  column exponents k = [0, 5, 4, 7, 14, 3, 14, 1, 10, 13, 3, 0, 15, 10, 1, 12], twisted cols = [1, 2, 5, 6, 8, 11, 12, 14]
+  distinct quadratics a w^2 + b w + conj(a) = 0 over the 16 rows: 2
+    a = (np.int64(-2), np.int64(0), np.int64(-2), np.int64(-4), np.int64(-2), np.int64(0), np.int64(2), np.int64(-4))  b = (np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0))
+    a = (np.int64(2), np.int64(0), np.int64(2), np.int64(4), np.int64(2), np.int64(0), np.int64(-2), np.int64(4))  b = (np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0))
+  integer poly (deg 16) max coeff err 1.1903453848265453e-07 
+  coeffs [4734976, 0, 8912896, 0, 8388608, 0, 6815744, 0, 5275648, 0, 6815744, 0, 8388608, 0, 8912896, 0, 4734976]
+  content 16384
+  n<=60 with w^n=1: []  min |w^n-1| = 0.07356251940809234
+class 9: w = exp(2 pi i * 0.058169501311788),  column exponents k = [0, 4, 1, 5, 8, 4, 9, 5, 2, 14, 11, 7, 7, 3, 10, 14], twisted cols = [1, 2, 4, 7, 8, 11, 13, 15]
+  distinct quadratics a w^2 + b w + conj(a) = 0 over the 16 rows: 2
+    a = (np.int64(0), np.int64(-2), np.int64(-4), np.int64(2), np.int64(0), np.int64(-2), np.int64(-4), np.int64(2))  b = (np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0))
+    a = (np.int64(0), np.int64(2), np.int64(4), np.int64(-2), np.int64(0), np.int64(2), np.int64(4), np.int64(-2))  b = (np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0))
+  integer poly (deg 16) max coeff err 8.235248146272948e-07 
+  coeffs [4734976, 0, -15597568, 0, 34013184, 0, -50462720, 0, 58818560, 0, -50462720, 0, 34013184, 0, -15597568, 0, 4734976]
+  content 16384
+  n<=60 with w^n=1: []  min |w^n-1| = 0.06984525083088339
+
+class 8: |P_i|^2 values [(np.int64(8), np.int64(-2), np.int64(0), np.int64(2), np.int64(0), np.int64(-2), np.int64(0), np.int64(2)), (np.int64(8), np.int64(2), np.int64(0), np.int64(-2), np.int64(0), np.int64(2), np.int64(0), np.int64(-2))]
+          |Q_i|^2 values [(np.int64(8), np.int64(-2), np.int64(0), np.int64(2), np.int64(0), np.int64(-2), np.int64(0), np.int64(2)), (np.int64(8), np.int64(2), np.int64(0), np.int64(-2), np.int64(0), np.int64(2), np.int64(0), np.int64(-2))]
+   a = [2, 0, 2, 4, 2, 0, -2, 4]   -conj(a)/a in mu_16 for m in []  |a|^2 = [48, 0, 8, 0, 0, 0, -8, 0] numerically 59.31370849898474
+   w vs i*conj(a)/|a|: (0.9382866882339197+0.3458584836071299j) (0.9382866882339196+0.3458584836071299j)
+   row multipliers x_i/x_0 phases (units 2pi/16): [0.0, 12.0, 10.0, 9.274447, 5.274447, 14.0, 3.274447, 15.274447, 0.274447, 4.274447, 1.0, 13.0, 3.0, 2.274447, 7.0, 14.274447]
+class 9: |P_i|^2 values [(np.int64(8), np.int64(-2), np.int64(0), np.int64(-2), np.int64(0), np.int64(2), np.int64(0), np.int64(2)), (np.int64(8), np.int64(2), np.int64(0), np.int64(2), np.int64(0), np.int64(-2), np.int64(0), np.int64(-2))]
+          |Q_i|^2 values [(np.int64(8), np.int64(-2), np.int64(0), np.int64(-2), np.int64(0), np.int64(2), np.int64(0), np.int64(2)), (np.int64(8), np.int64(2), np.int64(0), np.int64(2), np.int64(0), np.int64(-2), np.int64(0), np.int64(-2))]
+   a = [0, -2, -4, 2, 0, -2, -4, 2]   -conj(a)/a in mu_16 for m in []  |a|^2 = [48, 0, -8, 0, 0, 0, 8, 0] numerically 36.68629150101523
+   w vs i*conj(a)/|a|: (0.9339488310944648+0.35740674433659303j) (-0.9339488310944648-0.35740674433659325j)
+   row multipliers x_i/x_0 phases (units 2pi/16): [0.0, 1.349386, 5.349386, 4.0, 3.349386, 10.0, 7.349386, 14.0, 10.349386, 4.349386, 7.0, 6.349386, 11.0, 9.0, 5.0, 0.349386]
+
+(1+sqrt2)(5-2sqrt2) sqrt2 = (6, 1)  (should be 6+sqrt2 = (6,1))
+(5+2sqrt2)(5-2sqrt2) = (17, 0)  (should be 17)   17 mod 16 = 1

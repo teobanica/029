@@ -1,0 +1,30 @@
+  progress 0/262144: 0 vectors, 0 bistochastic
+  first bistochastic b exponents: 0 2 2 0 1 1 0 0 0 0 1 1 3 0 1 1 3 3 3 2 
+  progress 32768/262144: 3610 vectors, 2392 bistochastic
+  progress 65536/262144: 7168 vectors, 4752 bistochastic
+  progress 98304/262144: 11190 vectors, 7376 bistochastic
+  progress 131072/262144: 15264 vectors, 10032 bistochastic
+  progress 163840/262144: 18834 vectors, 12392 bistochastic
+  progress 196608/262144: 22432 vectors, 14784 bistochastic
+  progress 229376/262144: 26494 vectors, 17440 bistochastic
+had20_0.txt: 30528 vectors b in mu_4^20 with all |row sums|^2=20; 20064 give a bistochastic Butson form over mu_4
+  progress 0/262144: 0 vectors, 0 bistochastic
+  first bistochastic b exponents: 0 2 3 1 1 1 0 0 0 0 3 1 0 3 2 1 0 3 2 1 
+  progress 32768/262144: 3396 vectors, 2384 bistochastic
+  progress 65536/262144: 6768 vectors, 4752 bistochastic
+  progress 98304/262144: 10524 vectors, 7384 bistochastic
+  progress 131072/262144: 14304 vectors, 10032 bistochastic
+  progress 163840/262144: 17700 vectors, 12384 bistochastic
+  progress 196608/262144: 21072 vectors, 14784 bistochastic
+  progress 229376/262144: 24828 vectors, 17448 bistochastic
+had20_1.txt: 28608 vectors b in mu_4^20 with all |row sums|^2=20; 20064 give a bistochastic Butson form over mu_4
+  progress 0/262144: 0 vectors, 0 bistochastic
+  first bistochastic b exponents: 0 3 1 2 1 1 0 0 0 0 3 0 1 3 2 3 1 0 2 1 
+  progress 32768/262144: 3402 vectors, 2376 bistochastic
+  progress 65536/262144: 6804 vectors, 4752 bistochastic
+  progress 98304/262144: 10584 vectors, 7392 bistochastic
+  progress 131072/262144: 14364 vectors, 10032 bistochastic
+  progress 163840/262144: 17782 vectors, 12416 bistochastic
+  progress 196608/262144: 21168 vectors, 14784 bistochastic
+  progress 229376/262144: 24932 vectors, 17416 bistochastic
+had20_2.txt: 28728 vectors b in mu_4^20 with all |row sums|^2=20; 20064 give a bistochastic Butson form over mu_4

@@ -1,0 +1,12 @@
+had20.0: 972 converged of 2000; ranks {np.int64(18): np.int64(6), np.int64(19): np.int64(966)}; 475 invariant classes; sizes [8, 8, 7, 7, 7, 7, 7, 6, 6, 6, 6, 6]
+   cluster of 1: rank 19, degree of real field > 32 (height None, 90s)
+   cluster of 1: rank 19, degree of real field > 32 (height None, 93s)
+   cluster of 1: rank 19, degree of real field > 32 (height None, 133s)
+had20.1: 1030 converged of 2000; ranks {np.int64(18): np.int64(13), np.int64(19): np.int64(1017)}; 630 invariant classes; sizes [6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4]
+   cluster of 1: rank 19, degree of real field > 32 (height None, 105s)
+   cluster of 1: rank 19, degree of real field > 32 (height None, 113s)
+   cluster of 1: rank 19, degree of real field > 32 (height None, 124s)
+had20.2: 1062 converged of 2000; ranks {np.int64(18): np.int64(4), np.int64(19): np.int64(1058)}; 470 invariant classes; sizes [9, 8, 7, 7, 7, 7, 6, 6, 6, 6, 6, 6]
+   cluster of 1: rank 19, degree of real field > 32 (height None, 150s)
+   cluster of 1: rank 19, degree of real field > 32 (height None, 134s)
+   cluster of 1: rank 19, degree of real field > 32 (height None, 133s)

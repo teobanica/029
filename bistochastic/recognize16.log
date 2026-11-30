@@ -1,0 +1,10 @@
+had16.3: 554 converged, 554 distinct solutions with b_0=1
+11/40 cosines satisfy an integer polynomial of degree<=4 (coeffs<=12)
+   -0.999808362961 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))
+   -0.999555052 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))
+   -0.999291653385 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))
+   -0.999258946949 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))
+   -0.999010721212 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))
+   -0.998799803373 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))
+   -0.998309374628 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))
+   -0.998158772634 (1, np.int64(4), np.int64(6), np.int64(4), np.int64(1))

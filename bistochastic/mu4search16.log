@@ -1,0 +1,8 @@
++ python3 mu4search16.py 3 3
+had16.3 over mu_3: 0 column vectors (b_0=1), 0s
++ python3 mu4search16.py 4 3
+had16.3 over mu_4: 0 column vectors (b_0=1), 14s
++ python3 mu4search16.py 3 4
+had16.4 over mu_3: 0 column vectors (b_0=1), 0s
++ python3 mu4search16.py 4 4
+had16.4 over mu_4: 0 column vectors (b_0=1), 13s

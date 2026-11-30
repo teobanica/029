@@ -1,0 +1,20 @@
+BH(8,4) class 10: 2006 converged of 3000; Jacobian ranks {np.int64(7): np.int64(2006)}; 4 invariant classes
+   cluster of 1098 starts: isolated, degree of real field > 32 (height None, 94s)
+   cluster of 565 starts: isolated, degree of real field > 32 (height None, 109s)
+   cluster of 175 starts: isolated, degree of real field 8 (height 237387530931649, 1s)
+   cluster of 168 starts: isolated, degree of real field 8 (height 1498097909071151, 1s)
+BH(8,4) class 13: 2859 converged of 3000; Jacobian ranks {np.int64(7): np.int64(2859)}; 4 invariant classes
+   cluster of 1019 starts: isolated, degree of real field > 32 (height None, 79s)
+   cluster of 758 starts: isolated, degree of real field > 32 (height None, 99s)
+   cluster of 560 starts: isolated, degree of real field > 32 (height None, 84s)
+   cluster of 522 starts: isolated, degree of real field > 32 (height None, 80s)
+BH(8,4) class 11: 2026 converged of 3000; Jacobian ranks {np.int64(7): np.int64(2026)}; 4 invariant classes
+   cluster of 1093 starts: isolated, degree of real field > 32 (height None, 124s)
+   cluster of 606 starts: isolated, degree of real field > 32 (height None, 152s)
+   cluster of 170 starts: isolated, degree of real field > 32 (height None, 402s)
+   cluster of 157 starts: isolated, degree of real field 8 (height 171274475101967, 2s)
+BH(8,4) class 15: 2884 converged of 3000; Jacobian ranks {np.int64(7): np.int64(2884)}; 4 invariant classes
+   cluster of 1018 starts: isolated, degree of real field > 32 (height None, 224s)
+   cluster of 780 starts: isolated, degree of real field > 32 (height None, 262s)
+   cluster of 551 starts: isolated, degree of real field > 32 (height None, 168s)
+   cluster of 535 starts: isolated, degree of real field > 32 (height None, 159s)

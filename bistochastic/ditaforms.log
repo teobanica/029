@@ -1,0 +1,27 @@
+F_2 x_Q F_2: 5 random Q, bistochastic with sums N
+scrambled F_2 x_Q F_2: 5 random Q, bistochastic with sums N
+F_3 x_Q F_3: 5 random Q, bistochastic with sums N
+scrambled F_3 x_Q F_3: 5 random Q, bistochastic with sums N
+F_4 x_Q F_4: 5 random Q, bistochastic with sums N
+scrambled F_4 x_Q F_4: 5 random Q, bistochastic with sums N
+F_5 x_Q F_5: 5 random Q, bistochastic with sums N
+scrambled F_5 x_Q F_5: 5 random Q, bistochastic with sums N
+F_6 x_Q F_6: 5 random Q, bistochastic with sums N
+scrambled F_6 x_Q F_6: 5 random Q, bistochastic with sums N
+F_7 x_Q F_7: 5 random Q, bistochastic with sums N
+scrambled F_7 x_Q F_7: 5 random Q, bistochastic with sums N
+F_8 x_Q F_8: 5 random Q, bistochastic with sums N
+scrambled F_8 x_Q F_8: 5 random Q, bistochastic with sums N
+T_6 x_Q F_6: 5 random Q, bistochastic with sums N
+F_6 x_Q T_6: 5 random Q, bistochastic with sums N
+W_4 x_Q F_4: 5 random Q, bistochastic with sums N
+W_8 x_Q W_8: 5 random Q, bistochastic with sums N
+Butson: H, K, Q with entries in mu_3, order 9: form has entries in mu_3
+Butson: H, K, Q with entries in mu_4, order 16: form has entries in mu_4
+Butson: H, K, Q with entries in mu_5, order 25: form has entries in mu_5
+Butson: H, K, Q with entries in mu_6, order 36: form has entries in mu_6
+Butson: H, K, Q with entries in mu_8, order 16: form has entries in mu_8
+Real: H, K of order 2, Q with signs: regular real Hadamard of order 4, row sums 2
+Real: H, K of order 4, Q with signs: regular real Hadamard of order 16, row sums 4
+Real: H, K of order 8, Q with signs: regular real Hadamard of order 64, row sums 8
+All Dita form checks passed.

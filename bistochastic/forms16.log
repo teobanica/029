@@ -1,0 +1,8 @@
+had16.3: 375/400 random starts converged to exact bistochastic forms
+ order of roots of unity needed (None = not a root of unity of order <=48): Counter({None: 375})
+ Jacobian singular values (16 equations, 16 phases): [31.999865 31.99728  30.377137 29.755007 29.149572 28.935757 27.702706
+ 21.886898 20.606965 16.632115 15.222089 15.13075  11.275393 10.480669
+  1.922327  0.      ]
+ sample phases of b (in turns): [-0.       -0.104381 -0.467109  0.282891  0.152698  0.096633 -0.110509
+  0.139491 -0.097302  0.346633 -0.042491 -0.369765  0.207509  0.380235
+  0.25     -0.354381]

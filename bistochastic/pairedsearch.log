@@ -1,0 +1,12 @@
++ python3 pairedsearch.py 3 4
+had16.3, mu_4: 224 y with Ay flat (0s)
+  paired bistochastic forms: 0
++ python3 pairedsearch.py 3 8
+had16.3, mu_8: 896 y with Ay flat (0s)
+  paired bistochastic forms: 0
++ python3 pairedsearch.py 3 12
+had16.3, mu_12: 1568 y with Ay flat (0s)
+  paired bistochastic forms: 0
++ python3 pairedsearch.py 3 24
+had16.3, mu_24: 3584 y with Ay flat (35s)
+  paired bistochastic forms: 0

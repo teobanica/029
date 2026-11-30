@@ -1,0 +1,18 @@
++ python3 exactcover16.py 0 --first
+had16.0: |X|=213249, distinct nonempty supports 36037
+had16.0: exact covers (support level) = 1, by number of parts: {4: 1}  (0s)
+  first cover, (cols,rows) masks: [('0xf', '0xf'), ('0xf0', '0xf0'), ('0xf00', '0xf00'), ('0xf000', '0xf000')]
++ python3 exactcover16.py 1 --first
+had16.1: |X|=105729, distinct nonempty supports 26373
+had16.1: exact covers (support level) = 1, by number of parts: {4: 1}  (0s)
+  first cover, (cols,rows) masks: [('0xf', '0xf'), ('0xf0', '0xf0'), ('0xf00', '0xf00'), ('0xf000', '0xf000')]
++ python3 exactcover16.py 2 --first
+had16.2: |X|=51969, distinct nonempty supports 15973
+had16.2: exact covers (support level) = 1, by number of parts: {4: 1}  (0s)
+  first cover, (cols,rows) masks: [('0xf', '0xf'), ('0x3300', '0xf00'), ('0xcc00', '0xf000'), ('0xf0', '0xf0')]
++ python3 exactcover16.py 3 --first
+had16.3: |X|=25089, distinct nonempty supports 8428
+had16.3: exact covers (support level) = 0, by number of parts: {}  (2s)
++ python3 exactcover16.py 4 --first
+had16.4: |X|=25089, distinct nonempty supports 8428
+had16.4: exact covers (support level) = 0, by number of parts: {}  (3s)

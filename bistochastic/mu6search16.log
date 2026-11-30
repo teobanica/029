@@ -1,0 +1,13 @@
++ python3 mu6search16.py 2
+had16.2: |X| = 51969 ternary x with Hx in {0,+-4}^16  (1s)
+had16.2: 154752 vectors v in mu_6^16 (all global phases counted)  (102s)
+  check: |v|=1 True row sums [4.+0.j] col sums [4.+0.j] Hadamard True
+  column exponents (w6=e^{2pi i/6}): [4, 4, 4, 4, 4, 4, 1, 1, 4, 1, 4, 1, 4, 1, 1, 4]
+  row exponents: [2, 2, 2, 2, 2, 2, 5, 5, 2, 5, 2, 5, 5, 2, 2, 5]
+  of which with v in a coset of {+-1}^16 (real up to a global phase): 384
++ python3 mu6search16.py 3
+had16.3: |X| = 25089 ternary x with Hx in {0,+-4}^16  (1s)
+had16.3: 0 vectors v in mu_6^16 (all global phases counted)  (25s)
++ python3 mu6search16.py 4
+had16.4: |X| = 25089 ternary x with Hx in {0,+-4}^16  (1s)
+had16.4: 0 vectors v in mu_6^16 (all global phases counted)  (25s)

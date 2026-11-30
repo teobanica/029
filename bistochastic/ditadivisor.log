@@ -1,0 +1,11 @@
+M = 2, N = 4: bistochastic, all line sums sqrt(MN), largest error so far 2.2e-15
+M = 2, N = 6: bistochastic, all line sums sqrt(MN), largest error so far 6.2e-15
+M = 2, N = 8: bistochastic, all line sums sqrt(MN), largest error so far 8.0e-15
+M = 3, N = 6: bistochastic, all line sums sqrt(MN), largest error so far 8.3e-15
+M = 3, N = 9: bistochastic, all line sums sqrt(MN), largest error so far 1.4e-14
+M = 4, N = 8: bistochastic, all line sums sqrt(MN), largest error so far 1.4e-14
+M = 2, N = 12: bistochastic, all line sums sqrt(MN), largest error so far 2.5e-14
+M = 3, N = 12: bistochastic, all line sums sqrt(MN), largest error so far 3.3e-14
+M = 4, N = 12: bistochastic, all line sums sqrt(MN), largest error so far 4.6e-14
+M = 6, N = 12: bistochastic, all line sums sqrt(MN), largest error so far 4.8e-14
+M = 4, N = 16: bistochastic, all line sums sqrt(MN), largest error so far 4.8e-14
