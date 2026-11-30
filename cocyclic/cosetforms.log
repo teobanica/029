@@ -1,0 +1,16 @@
+orbit sizes (forms up to global phase): [43008, 43008, 21504, 21504, 21504, 21504, 21504, 21504, 5376, 5376]
+  16 cocyclic structures done: {2: [(8, 'nonnormal'), (8, 'normal')], 3: [(8, 'nonnormal')], 4: [(8, 'nonnormal')], 5: [(8, 'nonnormal'), (8, 'normal')], 6: [(8, 'nonnormal')], 7: [(8, 'nonnormal')], 8: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')], 9: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')]}
+  32 cocyclic structures done: {2: [(8, 'nonnormal'), (8, 'normal')], 3: [(8, 'nonnormal')], 4: [(8, 'nonnormal')], 5: [(8, 'nonnormal'), (8, 'normal')], 6: [(8, 'nonnormal')], 7: [(8, 'nonnormal')], 8: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')], 9: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')]}
+  48 cocyclic structures done: {2: [(8, 'nonnormal'), (8, 'normal')], 3: [(8, 'nonnormal')], 4: [(8, 'nonnormal')], 5: [(8, 'nonnormal'), (8, 'normal')], 6: [(8, 'nonnormal')], 7: [(8, 'nonnormal')], 8: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')], 9: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')]}
+  64 cocyclic structures done: {2: [(8, 'nonnormal'), (8, 'normal')], 3: [(8, 'nonnormal')], 4: [(8, 'nonnormal')], 5: [(8, 'nonnormal'), (8, 'normal')], 6: [(8, 'nonnormal')], 7: [(8, 'nonnormal')], 8: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')], 9: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')]}
+orbits coming from a reduction, with the indices [D8:G0] which produce them, and the type of G0:
+  orbit 0: none
+  orbit 1: none
+  orbit 2: [(8, 'nonnormal'), (8, 'normal')]
+  orbit 3: [(8, 'nonnormal')]
+  orbit 4: [(8, 'nonnormal')]
+  orbit 5: [(8, 'nonnormal'), (8, 'normal')]
+  orbit 6: [(8, 'nonnormal')]
+  orbit 7: [(8, 'nonnormal')]
+  orbit 8: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')]
+  orbit 9: [(2, 'normal'), (4, 'normal'), (8, 'nonnormal'), (8, 'normal')]

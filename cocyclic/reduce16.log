@@ -1,0 +1,5 @@
+index 2, G0 = [0, 1, 2, 3, 8, 9, 12, 13]: psi not trivial on G0
+index 2, G0 = [0, 3, 4, 7, 9, 10, 13, 15]: forms by class {9: 400}
+index 2, G0 = [0, 3, 5, 6, 9, 11, 13, 14]: psi not trivial on G0
+index 4, G0 = [0, 3, 9, 13]: forms by class {8: 218, 9: 182}
+index 8, G0 = [0, 3]: forms by class {2: 138, 5: 82, 8: 15, 9: 27}

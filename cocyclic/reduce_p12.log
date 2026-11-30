@@ -1,0 +1,52 @@
+
+=== G = D6
+  G0 = D3, index 2: U unitary; 2 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.42621)), 0)
+      ((np.float64(0.0), np.float64(0.92621)), 0)
+  G0 = Z6, index 2: U unitary; 2 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.375)), 24)
+      ((np.float64(0.0), np.float64(0.875)), 24)
+  G0 = D3, index 2: U unitary; 2 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.07379)), 0)
+      ((np.float64(0.0), np.float64(0.57379)), 0)
+  G0 = Z3, index 4: U unitary; 12 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.75), np.float64(0.125), np.float64(0.375)), 24)
+      ((np.float64(0.0), np.float64(0.875), np.float64(0.125), np.float64(0.75)), 24)
+      ((np.float64(0.0), np.float64(0.375), np.float64(0.625), np.float64(0.75)), 24)
+      ((np.float64(0.0), np.float64(0.75), np.float64(0.625), np.float64(0.875)), 24)
+      ((np.float64(0.0), np.float64(0.625), np.float64(0.25), np.float64(0.875)), 24)
+      ((np.float64(0.0), np.float64(0.875), np.float64(0.75), np.float64(0.625)), 24)
+      ((np.float64(0.0), np.float64(0.125), np.float64(0.25), np.float64(0.375)), 24)
+      ((np.float64(0.0), np.float64(0.625), np.float64(0.375), np.float64(0.25)), 24)
+      ((np.float64(0.0), np.float64(0.25), np.float64(0.375), np.float64(0.125)), 24)
+      ((np.float64(0.0), np.float64(0.375), np.float64(0.75), np.float64(0.125)), 24)
+      ((np.float64(0.0), np.float64(0.125), np.float64(0.875), np.float64(0.25)), 24)
+      ((np.float64(0.0), np.float64(0.25), np.float64(0.875), np.float64(0.625)), 24)
+
+=== G = Z6xZ2
+  G0 = Z6, index 2: U unitary; 2 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.875)), 24)
+      ((np.float64(0.0), np.float64(0.375)), 24)
+  G0 = Z6, index 2: U unitary; 2 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.375)), 24)
+      ((np.float64(0.0), np.float64(0.875)), 24)
+  G0 = Z6, index 2: U unitary; 2 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.375)), 24)
+      ((np.float64(0.0), np.float64(0.875)), 24)
+  G0 = Z2^2, index 3: psi not trivial on G0
+  G0 = Z3, index 4: U unitary; 12 vectors c found, (c in turns, entries in mu_n or 0):
+      ((np.float64(0.0), np.float64(0.875), np.float64(0.25), np.float64(0.125)), 24)
+      ((np.float64(0.0), np.float64(0.625), np.float64(0.875), np.float64(0.75)), 24)
+      ((np.float64(0.0), np.float64(0.875), np.float64(0.625), np.float64(0.25)), 24)
+      ((np.float64(0.0), np.float64(0.125), np.float64(0.75), np.float64(0.875)), 24)
+      ((np.float64(0.0), np.float64(0.25), np.float64(0.875), np.float64(0.625)), 24)
+      ((np.float64(0.0), np.float64(0.25), np.float64(0.375), np.float64(0.125)), 24)
+      ((np.float64(0.0), np.float64(0.375), np.float64(0.125), np.float64(0.25)), 24)
+      ((np.float64(0.0), np.float64(0.125), np.float64(0.375), np.float64(0.75)), 24)
+      ((np.float64(0.0), np.float64(0.75), np.float64(0.625), np.float64(0.875)), 24)
+      ((np.float64(0.0), np.float64(0.375), np.float64(0.25), np.float64(0.625)), 24)
+      ((np.float64(0.0), np.float64(0.625), np.float64(0.75), np.float64(0.375)), 24)
+      ((np.float64(0.0), np.float64(0.75), np.float64(0.125), np.float64(0.375)), 24)
+
+=== G = A4
+  G0 = Z2^2, index 3: psi not trivial on G0

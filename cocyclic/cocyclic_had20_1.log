@@ -1,0 +1,9 @@
+|Aut| = 3840, image in S_20: 1920, kernel: 2
+Sylow 2-subgroup of the image: order 128
+semiregular subgroups of order 4 in it: 40;  semiregular elements of order 5: 384
+regular subgroups found: 96  (1s)
+
+ group G   rows regular   z in [R,R]   |[R,R]|   number of subgroups R found
+ D10      True           False              5   96
+centrally regular examples saved: [('D10', True, False, 5)]
+done in 3s

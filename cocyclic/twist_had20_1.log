@@ -1,0 +1,14 @@
+
+=== G = D10, z in [E,E]: False
+  psi is a coboundary over T: 4 group-developed forms conj(phi(gh)); (entries in mu_n, row sum): {(4, (4-2j)): 1, (4, (2+4j)): 1, (4, (2-4j)): 1, (4, (4+2j)): 1}
+  G0 = D5: 2 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(10.0), 4, 4): 4
+  G0 = D5: 2 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(18.0), 4, 4): 4
+  G0 = Z10: 10 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(1.5279), 0, 0): 4
+      (np.float64(10.4721), 0, 0): 4
+      (np.float64(16.0), 4, 4): 2
+      (np.float64(18.4721), 0, 0): 4
+      (np.float64(4.0), 4, 4): 2
+      (np.float64(9.5279), 0, 0): 4

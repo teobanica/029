@@ -1,0 +1,22 @@
+
+=== G = D6, z in [E,E]: True
+  G0 = D3: 2 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(10.0), 0, 0): 4
+  G0 = Z6: 6 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(2.0), 0, 0): 4
+      (np.float64(8.0), 8, 24): 8
+  G0 = D3: 2 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(2.0), 0, 0): 4
+
+=== G = Z6xZ2, z in [E,E]: True
+  G0 = Z6: 6 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(2.0), 0, 0): 4
+      (np.float64(8.0), 8, 24): 8
+  G0 = Z6: 6 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(2.0), 0, 0): 4
+      (np.float64(8.0), 8, 24): 8
+  G0 = Z6: 6 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(10.0), 0, 0): 4
+      (np.float64(4.0), 8, 24): 8
+
+=== G = A4, z in [E,E]: True

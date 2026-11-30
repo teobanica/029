@@ -1,0 +1,31 @@
+|Aut| = 21504, N = 8
+  Sylow: |S| = 4, normalizer 21504  (0s)
+  Sylow: |S| = 8, normalizer 3072  (0s)
+  Sylow: |S| = 16, normalizer 512  (0s)
+  Sylow: |S| = 32, normalizer 1536  (0s)
+  Sylow: |S| = 64, normalizer 512  (0s)
+  Sylow: |S| = 128, normalizer 256  (0s)
+  Sylow: |S| = 256, normalizer 256  (0s)
+  Sylow: |S| = 512, normalizer 512  (0s)
+  Sylow: |S| = 1024, normalizer 1024  (0s)
+Sylow 2-subgroup of order 1024
+image of S in S_N: 64
+regular subgroups of the image of S: 28  (0s)
+
+ group G     rows regular   z in [R,R]   |[R,R]|   number of subgroups R of S
+ D4           False          False              2   272
+ D4           False          True               4   16
+ D4           True           False              2   80
+ D4           True           True               4   16
+ Q8           False          False              2   32
+ Z2^3         False          False              1   44
+ Z2^3         False          True               2   364
+ Z2^3         True           False              1   28
+ Z2^3         True           True               2   140
+ Z4xZ2        False          False              1   92
+ Z4xZ2        False          True               2   100
+ Z4xZ2        True           False              1   28
+ Z4xZ2        True           True               2   20
+
+done in 3s
+centrally regular subgroups saved: {('Z2^3', True, True, 2): 140, ('Z2^3', True, False, 1): 28, ('Z4xZ2', True, False, 1): 28, ('Z4xZ2', True, True, 2): 20, ('D4', True, True, 4): 16, ('D4', True, False, 2): 80}

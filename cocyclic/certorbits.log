@@ -1,0 +1,11 @@
+class 0: stabilizer of order 2, orbit of size 43008, images equal to another representative or to a conjugate: 0; reductions along: none
+class 1: stabilizer of order 2, orbit of size 43008, images equal to another representative or to a conjugate: 0; reductions along: none
+class 2: stabilizer of order 4, orbit of size 21504, images equal to another representative or to a conjugate: 0; reductions along: ['r^4', 'reflection']
+class 3: stabilizer of order 4, orbit of size 21504, images equal to another representative or to a conjugate: 0; reductions along: ['reflection']
+class 4: stabilizer of order 4, orbit of size 21504, images equal to another representative or to a conjugate: 0; reductions along: ['reflection']
+class 5: stabilizer of order 4, orbit of size 21504, images equal to another representative or to a conjugate: 0; reductions along: ['r^4', 'reflection']
+class 6: stabilizer of order 4, orbit of size 21504, images equal to another representative or to a conjugate: 0; reductions along: ['reflection']
+class 7: stabilizer of order 4, orbit of size 21504, images equal to another representative or to a conjugate: 0; reductions along: ['reflection']
+class 8: stabilizer of order 16, orbit of size 5376, images equal to another representative or to a conjugate: 0; reductions along: ['r', 'r^2', 'r^4', 'reflection']
+class 9: stabilizer of order 16, orbit of size 5376, images equal to another representative or to a conjugate: 0; reductions along: ['r', 'r^2', 'r^4', 'reflection']
+all distances outside (1e-12,1e-9): True

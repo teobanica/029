@@ -1,0 +1,11 @@
+|Aut| = 190080, image in S_12: 95040, kernel: 2
+Sylow 2-subgroup of the image: order 64
+semiregular subgroups of order 4 in it: 8;  semiregular elements of order 3: 2640
+regular subgroups found: 96  (1s)
+
+ group G   rows regular   z in [R,R]   |[R,R]|   number of subgroups R found
+ A4       True           True               8   16
+ D6       True           True               6   72
+ Z6xZ2    True           True               2   8
+centrally regular examples saved: [('D6', True, True, 6), ('Z6xZ2', True, True, 2), ('A4', True, True, 8)]
+done in 2s

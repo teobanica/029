@@ -1,0 +1,26 @@
+G = D10: labeling (rows inverted False, columns inverted False); cocycle identity holds; (psi(g,h)) is Hadamard; psi symmetric: False; |[E,E]| = 10; z in [E,E]: True
+  so psi is NOT a coboundary over T
+G = Z10xZ2: labeling (rows inverted False, columns inverted False); cocycle identity holds; (psi(g,h)) is Hadamard; psi symmetric: False; |[E,E]| = 2; z in [E,E]: True
+  so psi is NOT a coboundary over T
+summary: {('D10', True): 1, ('Z10xZ2', True): 1}
+cocyclic matrix (psi(g,h)) of the first one, + and - for 1 and -1:
+  ++++++++++++++++++++
+  +--++-+--++-+---++-+
+  ++--++---+---++++--+
+  +-+--++-+---+++-++--
+  ++-----++++-+-+-+-+-
+  +--+-++--+-++-++--+-
+  +--+-+-++-+-++-+---+
+  +++++-----+++++-----
+  +-+-+--+-+--++-+-++-
+  ++-+--++-----++--+++
+  +--++--++--+--++++--
+  +-+--+-+-+++--+--+-+
+  ++++++++++----------
+  ++--++--+--++----+++
+  ++----+-++++-+-+-+--
+  ++++-+----+----++++-
+  +-+-+-+-+-+---++--++
+  +---++++--++-+--+-+-
+  +++---++---++--++--+
+  +-++----++-+-+--+-++

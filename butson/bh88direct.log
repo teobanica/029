@@ -1,0 +1,144 @@
+BH(8,8) #  1:    896 flat column vectors,    896 with row phases in mu_8
+BH(8,8) #  2:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) #  3:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) #  4:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) #  5:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #  6:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #  7:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #  8:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) #  9:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 10:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 11:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 12:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 13:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 14:    320 flat column vectors,    320 with row phases in mu_8
+BH(8,8) # 15:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) # 16:    256 flat column vectors,    256 with row phases in mu_8
+BH(8,8) # 17:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 18:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 19:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) # 20:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 21:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 22:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 23:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 24:    256 flat column vectors,    256 with row phases in mu_8
+BH(8,8) # 25:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 26:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 27:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 28:    512 flat column vectors,    512 with row phases in mu_8
+BH(8,8) # 29:    128 flat column vectors,    128 with row phases in mu_8
+BH(8,8) # 30:    128 flat column vectors,    128 with row phases in mu_8
+BH(8,8) # 31:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 32:    320 flat column vectors,    320 with row phases in mu_8
+BH(8,8) # 33:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) # 34:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 35:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 36:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 37:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 38:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 39:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 40:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 41:    128 flat column vectors,    128 with row phases in mu_8
+BH(8,8) # 42:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 43:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 44:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 45:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 46:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 47:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 48:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 49:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 50:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 51:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 52:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 53:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 54:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 55:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 56:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 57:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 58:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 59:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 60:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 61:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 62:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 63:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 64:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 65:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 66:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 67:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 68:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 69:    128 flat column vectors,    128 with row phases in mu_8
+BH(8,8) # 70:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 71:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 72:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 73:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 74:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 75:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 76:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 77:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 78:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 79:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 80:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 81:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 82:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 83:    320 flat column vectors,    320 with row phases in mu_8
+BH(8,8) # 84:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 85:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 86:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 87:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 88:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 89:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 90:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 91:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 92:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 93:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 94:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 95:     96 flat column vectors,     96 with row phases in mu_8
+BH(8,8) # 96:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) # 97:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) # 98:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) # 99:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) #100:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #101:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #102:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #103:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #104:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #105:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #106:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #107:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) #108:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #109:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) #110:     32 flat column vectors,     32 with row phases in mu_8
+BH(8,8) #111:    192 flat column vectors,    192 with row phases in mu_8
+BH(8,8) #112:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #113:     48 flat column vectors,     48 with row phases in mu_8
+BH(8,8) #114:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #115:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #116:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #117:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #118:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #119:     48 flat column vectors,     48 with row phases in mu_8
+BH(8,8) #120:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #121:     64 flat column vectors,     64 with row phases in mu_8
+BH(8,8) #122:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #123:      8 flat column vectors,      8 with row phases in mu_8
+BH(8,8) #124:      8 flat column vectors,      8 with row phases in mu_8
+BH(8,8) #125:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #126:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #127:      8 flat column vectors,      8 with row phases in mu_8
+BH(8,8) #128:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #129:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #130:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #131:     80 flat column vectors,     80 with row phases in mu_8
+BH(8,8) #132:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #133:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #134:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #135:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #136:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #137:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #138:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #139:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #140:      0 flat column vectors,      0 with row phases in mu_8
+BH(8,8) #141:      8 flat column vectors,      8 with row phases in mu_8
+BH(8,8) #142:     24 flat column vectors,     24 with row phases in mu_8
+BH(8,8) #143:      8 flat column vectors,      8 with row phases in mu_8
+classes with NO bistochastic form over mu_8: 56 [43, 44, 45, 46, 47, 48, 50, 51, 53, 54, 55, 56, 58, 59, 60, 61, 62, 63, 64, 65, 72, 74, 75, 77, 78, 79, 80, 81, 82, 86, 87, 88, 93, 96, 104, 105, 106, 108, 112, 114, 116, 122, 125, 126, 128, 129, 130, 132, 133, 134, 135, 136, 137, 138, 139, 140]

@@ -1,0 +1,20 @@
+G = D6: labeling (rows inverted False, columns inverted False); cocycle identity holds; (psi(g,h)) is Hadamard; psi symmetric: False; |[E,E]| = 6; z in [E,E]: True
+  so psi is NOT a coboundary over T
+G = Z6xZ2: labeling (rows inverted False, columns inverted False); cocycle identity holds; (psi(g,h)) is Hadamard; psi symmetric: False; |[E,E]| = 2; z in [E,E]: True
+  so psi is NOT a coboundary over T
+G = A4: labeling (rows inverted False, columns inverted False); cocycle identity holds; (psi(g,h)) is Hadamard; psi symmetric: False; |[E,E]| = 8; z in [E,E]: True
+  so psi is NOT a coboundary over T
+summary: {('D6', True): 1, ('Z6xZ2', True): 1, ('A4', True): 1}
+cocyclic matrix (psi(g,h)) of the first one, + and - for 1 and -1:
+  ++++++++++++
+  +--+++-+--+-
+  ++---+++-+--
+  +-+--+---+++
+  ++-+--+---++
+  +--+---+++-+
+  +-+++-+--+--
+  ++++-+--+---
+  +++-+--+---+
+  +---+++-+--+
+  ++--+---+++-
+  +-+---+++-+-

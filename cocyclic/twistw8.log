@@ -1,0 +1,72 @@
+
+=== G = Z2^3, z in [E,E]: True
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z2^2: psi is not a coboundary on G0
+  G0 = Z2^2: psi is not a coboundary on G0
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(0.0), 'free', 0): 2
+      (np.float64(8.0), 'free', 0): 2
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z2^2: psi is not a coboundary on G0
+  G0 = Z2^2: psi is not a coboundary on G0
+
+=== G = Z2^3, z in [E,E]: False
+  psi is a coboundary over T: 8 group-developed forms conj(phi(gh)); (entries in mu_n, row sum): {(4, (2-2j)): 3, (4, (-2-2j)): 1, (4, (2+2j)): 3, (4, (-2+2j)): 1}
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 1, 4): 4
+      (np.float64(4.0), 2, 4): 4
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(0.0), 'free', 0): 2
+      (np.float64(8.0), 'free', 0): 2
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(0.0), 'free', 0): 2
+      (np.float64(8.0), 'free', 0): 2
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(0.0), 'free', 0): 2
+      (np.float64(8.0), 'free', 0): 2
+
+=== G = Z4xZ2, z in [E,E]: False
+  psi is a coboundary over T: 8 group-developed forms conj(phi(gh)); (entries in mu_n, row sum): {(4, (2-2j)): 3, (4, (-2-2j)): 1, (4, (2+2j)): 3, (4, (-2+2j)): 1}
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(0.0), 'free', 0): 2
+      (np.float64(8.0), 'free', 0): 2
+  G0 = Z4: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z4: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+
+=== G = Z4xZ2, z in [E,E]: True
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(0.0), 'free', 0): 2
+      (np.float64(8.0), 'free', 0): 2
+  G0 = Z4: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z4: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+
+=== G = D4, z in [E,E]: True
+  G0 = Z2^2: psi is not a coboundary on G0
+  G0 = Z2^2: psi is not a coboundary on G0
+  G0 = Z4: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(1.1716), 1, 8): 2
+      (np.float64(1.1716), 2, 8): 2
+      (np.float64(6.8284), 1, 8): 2
+      (np.float64(6.8284), 2, 8): 2
+
+=== G = D4, z in [E,E]: False
+  psi is a coboundary over T: 4 group-developed forms conj(phi(gh)); (entries in mu_n, row sum): {(4, (2-2j)): 1, (4, (-2+2j)): 1, (4, (2+2j)): 1, (4, (-2-2j)): 1}
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(0.0), 'free', 0): 2
+      (np.float64(8.0), 'free', 0): 2
+  G0 = Z2^2: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
+  G0 = Z4: 4 trivializations; forms by (|S0|^2, order of w, entries in mu_n or 0):
+      (np.float64(4.0), 4, 4): 8
